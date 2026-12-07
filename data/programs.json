@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:17+09:00",
+  "updated_at": "2026-12-08T08:20+09:00",
   "count": 20,
   "programs": [
     {
@@ -16,7 +16,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 36,
+      "views": 41,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16785"
     },
     {
@@ -33,7 +33,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 186,
+      "views": 212,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16783"
     },
     {
@@ -50,7 +50,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 77,
+      "views": 82,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
     },
     {
@@ -67,7 +67,7 @@
       ],
       "mileage": null,
       "status": "신청가능",
-      "views": 385,
+      "views": 395,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16779"
     },
     {
@@ -84,7 +84,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 171,
+      "views": 176,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16778"
     },
     {
@@ -101,7 +101,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 415,
+      "views": 443,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16777"
     },
     {
@@ -118,7 +118,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 599,
+      "views": 627,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16775"
     },
     {
@@ -135,7 +135,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 793,
+      "views": 796,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16774"
     },
     {
@@ -152,7 +152,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 288,
+      "views": 289,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16773"
     },
     {
@@ -168,7 +168,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 583,
+      "views": 596,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16770"
     },
     {
@@ -184,7 +184,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 406,
+      "views": 409,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16768"
     },
     {
@@ -200,7 +200,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 542,
+      "views": 545,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16767"
     },
     {
@@ -217,7 +217,7 @@
       ],
       "mileage": 15,
       "status": "신청가능",
-      "views": 399,
+      "views": 404,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16772"
     },
     {
@@ -252,7 +252,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 698,
+      "views": 704,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16761"
     },
     {
@@ -301,7 +301,7 @@
       ],
       "mileage": 25,
       "status": "신청가능",
-      "views": 599,
+      "views": 600,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16747"
     },
     {
@@ -319,7 +319,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 1097,
+      "views": 1098,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16726"
     },
     {
@@ -336,7 +336,7 @@
       ],
       "mileage": 5,
       "status": "신청마감",
-      "views": 27,
+      "views": 28,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16781"
     }
   ]
