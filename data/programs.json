@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T10:29+09:00",
-  "count": 19,
+  "updated_at": "2026-12-21T00:27+09:00",
+  "count": 16,
   "programs": [
     {
       "id": "16794",
@@ -16,7 +16,7 @@
       ],
       "mileage": 35,
       "status": "신청가능",
-      "views": 666,
+      "views": 691,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16794"
     },
     {
@@ -34,7 +34,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 399,
+      "views": 414,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16790"
     },
     {
@@ -51,7 +51,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 160,
+      "views": 163,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16785"
     },
     {
@@ -68,7 +68,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 747,
+      "views": 755,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16783"
     },
     {
@@ -85,7 +85,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 328,
+      "views": 335,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
     },
     {
@@ -102,7 +102,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 424,
+      "views": 430,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16778"
     },
     {
@@ -119,7 +119,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 588,
+      "views": 597,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16773"
     },
     {
@@ -135,7 +135,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 923,
+      "views": 939,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16770"
     },
     {
@@ -151,7 +151,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 600,
+      "views": 616,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16768"
     },
     {
@@ -167,7 +167,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 821,
+      "views": 833,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16767"
     },
     {
@@ -184,40 +184,8 @@
       ],
       "mileage": 25,
       "status": "신청가능",
-      "views": 693,
+      "views": 704,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16752"
-    },
-    {
-      "id": "16749",
-      "title": "2026학년도 겨울방학 행복증진(지.행.중) 집단상담 프로그램",
-      "benefit": "매회기 맛있는 간식 제공!",
-      "apply_start": "2026-11-11",
-      "apply_end": "2026-12-21",
-      "course_start": "2026-12-22",
-      "course_end": "2027-01-20",
-      "competencies": [
-        "공감소통역량"
-      ],
-      "mileage": 25,
-      "status": "신청가능",
-      "views": 656,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16749"
-    },
-    {
-      "id": "16747",
-      "title": "2026학년도 겨울방학 대인관계(우.주.다!) 집단상담 프로그램",
-      "benefit": "매회기 맛있는 간식 제공!",
-      "apply_start": "2026-11-11",
-      "apply_end": "2026-12-21",
-      "course_start": "2026-12-22",
-      "course_end": "2027-01-20",
-      "competencies": [
-        "공감소통역량"
-      ],
-      "mileage": 25,
-      "status": "신청가능",
-      "views": 729,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16747"
     },
     {
       "id": "16788",
@@ -234,7 +202,7 @@
       ],
       "mileage": 10,
       "status": "대기신청",
-      "views": 898,
+      "views": 906,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16788"
     },
     {
@@ -252,7 +220,7 @@
       ],
       "mileage": 20,
       "status": "대기신청",
-      "views": 1088,
+      "views": 1101,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16789"
     },
     {
@@ -269,7 +237,7 @@
       ],
       "mileage": null,
       "status": "대기신청",
-      "views": 1110,
+      "views": 1122,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16779"
     },
     {
@@ -286,25 +254,8 @@
       ],
       "mileage": 5,
       "status": "신청마감",
-      "views": 233,
+      "views": 239,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16802"
-    },
-    {
-      "id": "16781",
-      "title": "[홍보] 2027학년도 도서관 비교과프로그램 운영을 위한 선호도조사 실시 안내",
-      "benefit": null,
-      "apply_start": "2026-12-07",
-      "apply_end": "2026-12-20",
-      "course_start": "2026-12-07",
-      "course_end": "2026-12-20",
-      "competencies": [
-        "공감소통역량",
-        "창의융합역량"
-      ],
-      "mileage": 5,
-      "status": "신청마감",
-      "views": 112,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16781"
     },
     {
       "id": "16774",
@@ -320,7 +271,7 @@
       ],
       "mileage": 5,
       "status": "신청마감",
-      "views": 1194,
+      "views": 1200,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16774"
     }
   ]
