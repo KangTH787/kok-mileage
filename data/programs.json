@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T11:58+09:00",
-  "count": 17,
+  "updated_at": "2026-12-23T19:58+09:00",
+  "count": 14,
   "programs": [
     {
       "id": "16794",
@@ -16,7 +16,7 @@
       ],
       "mileage": 35,
       "status": "신청가능",
-      "views": 819,
+      "views": 839,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16794"
     },
     {
@@ -34,7 +34,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 477,
+      "views": 489,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16790"
     },
     {
@@ -51,7 +51,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 181,
+      "views": 185,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16785"
     },
     {
@@ -68,7 +68,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 827,
+      "views": 832,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16783"
     },
     {
@@ -85,7 +85,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 378,
+      "views": 390,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
     },
     {
@@ -102,25 +102,8 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 513,
+      "views": 526,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16778"
-    },
-    {
-      "id": "16773",
-      "title": "2026학년도 책장 속 극장 12월(사랑) 오프라인 상영회 / 2026 Library Cinema _ December (Love) Offline Screening",
-      "benefit": null,
-      "apply_start": "2026-12-03",
-      "apply_end": "2026-12-23",
-      "course_start": "2026-12-23",
-      "course_end": "2026-12-23",
-      "competencies": [
-        "공감소통역량",
-        "창의융합역량"
-      ],
-      "mileage": 5,
-      "status": "신청가능",
-      "views": 719,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16773"
     },
     {
       "id": "16770",
@@ -135,7 +118,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 1056,
+      "views": 1073,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16770"
     },
     {
@@ -151,7 +134,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 676,
+      "views": 682,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16768"
     },
     {
@@ -167,7 +150,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 938,
+      "views": 960,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16767"
     },
     {
@@ -183,7 +166,7 @@
       ],
       "mileage": 25,
       "status": "신청가능",
-      "views": 761,
+      "views": 770,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16749"
     },
     {
@@ -199,7 +182,7 @@
       ],
       "mileage": 25,
       "status": "신청가능",
-      "views": 828,
+      "views": 832,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16747"
     },
     {
@@ -217,26 +200,8 @@
       ],
       "mileage": 10,
       "status": "대기신청",
-      "views": 953,
+      "views": 963,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16788"
-    },
-    {
-      "id": "16789",
-      "title": "[점프업] [6.직무역량개발:②직무교육] 맞춤형 직무교육(11차)_영상 콘텐츠 제작",
-      "benefit": null,
-      "apply_start": "2026-12-09",
-      "apply_end": "2026-12-23",
-      "course_start": "2026-12-28",
-      "course_end": "2027-01-08",
-      "competencies": [
-        "자기관리역량",
-        "디지털기술역량",
-        "공감소통역량"
-      ],
-      "mileage": 20,
-      "status": "대기신청",
-      "views": 1201,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16789"
     },
     {
       "id": "16779",
@@ -252,7 +217,7 @@
       ],
       "mileage": null,
       "status": "대기신청",
-      "views": 1185,
+      "views": 1204,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16779"
     },
     {
@@ -269,25 +234,8 @@
       ],
       "mileage": 5,
       "status": "신청마감",
-      "views": 361,
+      "views": 369,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16802"
-    },
-    {
-      "id": "16774",
-      "title": "2026학년도 책장 속 극장 12월(사랑) 온라인 프로그램",
-      "benefit": null,
-      "apply_start": "2026-12-03",
-      "apply_end": "2026-12-23",
-      "course_start": "2026-12-03",
-      "course_end": "2026-12-23",
-      "competencies": [
-        "공감소통역량",
-        "창의융합역량"
-      ],
-      "mileage": 5,
-      "status": "신청마감",
-      "views": 1237,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16774"
     }
   ]
 }
