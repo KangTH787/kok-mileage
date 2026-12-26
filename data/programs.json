@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T11:47+09:00",
-  "count": 11,
+  "updated_at": "2026-12-26T11:40+09:00",
+  "count": 10,
   "programs": [
     {
       "id": "16794",
@@ -16,7 +16,7 @@
       ],
       "mileage": 35,
       "status": "신청가능",
-      "views": 911,
+      "views": 933,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16794"
     },
     {
@@ -34,7 +34,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 516,
+      "views": 524,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16790"
     },
     {
@@ -51,7 +51,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 189,
+      "views": 197,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16785"
     },
     {
@@ -68,7 +68,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 892,
+      "views": 919,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16783"
     },
     {
@@ -85,25 +85,8 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 407,
+      "views": 420,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
-    },
-    {
-      "id": "16779",
-      "title": "[3.진로설계:①진로체험] 2026-2 직무체험 캠프(2차)_AI agent 2급 과정",
-      "benefit": "교재 제공, 자격증 응시 지원",
-      "apply_start": "2026-12-04",
-      "apply_end": "2026-12-25",
-      "course_start": "2026-12-29",
-      "course_end": "2027-01-06",
-      "competencies": [
-        "자기관리역량",
-        "창의융합역량"
-      ],
-      "mileage": null,
-      "status": "신청가능",
-      "views": 1251,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16779"
     },
     {
       "id": "16778",
@@ -119,7 +102,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 534,
+      "views": 540,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16778"
     },
     {
@@ -135,7 +118,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 1111,
+      "views": 1127,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16770"
     },
     {
@@ -151,7 +134,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 717,
+      "views": 728,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16768"
     },
     {
@@ -167,7 +150,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 1001,
+      "views": 1016,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16767"
     },
     {
@@ -185,7 +168,7 @@
       ],
       "mileage": 10,
       "status": "대기신청",
-      "views": 997,
+      "views": 1008,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16788"
     }
   ]
