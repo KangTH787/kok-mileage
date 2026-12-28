@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T11:25+09:00",
-  "count": 9,
+  "updated_at": "2026-12-29T05:22+09:00",
+  "count": 6,
   "programs": [
     {
       "id": "16790",
@@ -17,7 +17,7 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 567,
+      "views": 616,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16790"
     },
     {
@@ -34,7 +34,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 204,
+      "views": 212,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16785"
     },
     {
@@ -51,7 +51,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 960,
+      "views": 1000,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16783"
     },
     {
@@ -68,7 +68,7 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 440,
+      "views": 453,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
     },
     {
@@ -85,56 +85,8 @@
       ],
       "mileage": 20,
       "status": "신청가능",
-      "views": 588,
+      "views": 630,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16778"
-    },
-    {
-      "id": "16770",
-      "title": "[총 장학금 150만원/마일리지 20점] 2026학년도 학습포트폴리오 공모전(담당자 이메일로 제출해야 완료)",
-      "benefit": null,
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-28",
-      "course_start": "2026-12-01",
-      "course_end": "2026-12-28",
-      "competencies": [
-        "창의융합역량"
-      ],
-      "mileage": 20,
-      "status": "신청가능",
-      "views": 1266,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16770"
-    },
-    {
-      "id": "16768",
-      "title": "[총 장학금 100만원/마일리지 20점] 2026-2학기 CTL 어워드 공모전(담당자 이메일로 제출해야 완료)",
-      "benefit": null,
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-28",
-      "course_start": "2026-12-01",
-      "course_end": "2026-12-28",
-      "competencies": [
-        "창의융합역량"
-      ],
-      "mileage": 20,
-      "status": "신청가능",
-      "views": 835,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16768"
-    },
-    {
-      "id": "16767",
-      "title": "[총 장학금 150만원/마일리지 20점] 2026-2학기 좋은수업에세이 공모전(담당자 이메일로 제출해야 완료)",
-      "benefit": null,
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-28",
-      "course_start": "2026-12-01",
-      "course_end": "2026-12-28",
-      "competencies": [
-        "창의융합역량"
-      ],
-      "mileage": 20,
-      "status": "신청가능",
-      "views": 1164,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16767"
     },
     {
       "id": "16788",
@@ -151,7 +103,7 @@
       ],
       "mileage": 10,
       "status": "대기신청",
-      "views": 1067,
+      "views": 1103,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16788"
     }
   ]
