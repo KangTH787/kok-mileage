@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:08+09:00",
+  "updated_at": "2026-12-31T20:39+09:00",
   "count": 4,
   "programs": [
     {
@@ -16,25 +16,8 @@
       ],
       "mileage": 5,
       "status": "신청가능",
-      "views": 59,
+      "views": 103,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16803"
-    },
-    {
-      "id": "16782",
-      "title": "2026-동계방학 중앙도서관 문화프로그램 경성 다채움 특강 6회차\"책과 여행으로 만나는 더 넓은 세계\"",
-      "benefit": null,
-      "apply_start": "2026-12-07",
-      "apply_end": "2027-01-04",
-      "course_start": "2027-01-04",
-      "course_end": "2027-01-04",
-      "competencies": [
-        "공감소통역량",
-        "창의융합역량"
-      ],
-      "mileage": 5,
-      "status": "신청가능",
-      "views": 510,
-      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
     },
     {
       "id": "16788",
@@ -50,9 +33,26 @@
         "공감소통역량"
       ],
       "mileage": 10,
-      "status": "대기신청",
-      "views": 1194,
+      "status": "신청가능",
+      "views": 1212,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16788"
+    },
+    {
+      "id": "16782",
+      "title": "2026-동계방학 중앙도서관 문화프로그램 경성 다채움 특강 6회차\"책과 여행으로 만나는 더 넓은 세계\"",
+      "benefit": null,
+      "apply_start": "2026-12-07",
+      "apply_end": "2027-01-04",
+      "course_start": "2027-01-04",
+      "course_end": "2027-01-04",
+      "competencies": [
+        "공감소통역량",
+        "창의융합역량"
+      ],
+      "mileage": 5,
+      "status": "신청가능",
+      "views": 517,
+      "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16782"
     },
     {
       "id": "16821",
@@ -68,7 +68,7 @@
       ],
       "mileage": 5,
       "status": "신청마감",
-      "views": 31,
+      "views": 43,
       "url": "https://polaris.ks.ac.kr/site/reservation/lecture/lectureDetail?reservegroupid=1&menuid=001002002002&submode=lecture&reserveprogramid=L&viewtype=L&lecturegroupid=16821"
     }
   ]
